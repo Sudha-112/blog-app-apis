@@ -1,4 +1,4 @@
-# Blog App Apis
+# Blog App Apis 
 A RESTful Blog Application built using Spring Boot.
 
 ## Tech Stack
