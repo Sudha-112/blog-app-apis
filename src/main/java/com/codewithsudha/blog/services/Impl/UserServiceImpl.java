@@ -85,8 +85,8 @@ public class UserServiceImpl implements UserService {   //This class is the impl
        User user =  this.userRepo.findById(userId).orElseThrow(()-> new ResourceNotFoundException("User", " Id ", userId));
 
        user.getRoles().clear();  // first delete entries in roles
-       this.userRepo.save(user);  // then delete in users table
-       this.userRepo.delete(user);
+       this.userRepo.save(user);
+       this.userRepo.delete(user);// then delete in users table
     }
 
     public User dtoToUser(UserDto userDto){  // converting UserDto into User entity
