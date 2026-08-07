@@ -20,7 +20,7 @@ public class CustomUserDetailService implements UserDetailsService {
     @Override
     public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
 
-        //loading user form databases by username
+        //loading user from databases by username
 
         User user = this.userRepo.findByEmail(username).orElseThrow(()-> new ResourceNotFoundException("User","Email : " + username,0));
 
